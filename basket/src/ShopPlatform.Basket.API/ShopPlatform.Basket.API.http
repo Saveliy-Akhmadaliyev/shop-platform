@@ -1,0 +1,6 @@
+@ShopPlatform.Basket.API_HostAddress = http://localhost:5152
+
+GET {{ShopPlatform.Basket.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

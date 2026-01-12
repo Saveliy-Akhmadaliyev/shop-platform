@@ -1,0 +1,6 @@
+@ShopPlatform.Gateway_HostAddress = http://localhost:5084
+
+GET {{ShopPlatform.Gateway_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

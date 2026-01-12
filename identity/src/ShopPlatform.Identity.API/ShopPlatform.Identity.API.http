@@ -1,0 +1,6 @@
+@ShopPlatform.Identity.API_HostAddress = http://localhost:5049
+
+GET {{ShopPlatform.Identity.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
